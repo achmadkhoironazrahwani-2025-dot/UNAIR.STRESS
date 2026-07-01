@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>StressSense AI</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>
+
+            🧠 StressSense AI
+
+        </h1>
+
+        <p>
+
+            AI Facial Stress Level Estimation
+
+        </p>
+
+    </div>
+
+
+    <div class="camera-section">
+
+        <video
+            id="video"
+            autoplay
+            muted
+            playsinline>
+
+        </video>
+
+        <canvas id="overlay"></canvas>
+
+    </div>
+
+
+    <div class="status-card">
+
+        <div class="row">
+
+            <span>Status</span>
+
+            <span id="faceStatus">
+
+                🔴 No Face
+
+            </span>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Emotion</span>
+
+            <span id="emotion">
+
+                -
+
+            </span>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Stress Level</span>
+
+            <span id="stress">
+
+                -
+
+            </span>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Confidence</span>
+
+            <span id="confidence">
+
+                -
+
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="progress-box">
+
+        <div class="progress">
+
+            <div
+                id="progressBar"
+                class="progress-fill">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="recommendation">
+
+        <h3>
+
+            Recommendation
+
+        </h3>
+
+        <ul id="tips">
+
+            <li>
+
+                Waiting for analysis...
+
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="buttons">
+
+        <button id="startBtn">
+
+            ▶ Start Camera
+
+        </button>
+
+        <button id="stopBtn">
+
+            ⏹ Stop Camera
+
+        </button>
+
+        <button id="captureBtn">
+
+            📷 Capture
+
+        </button>
+
+    </div>
+
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_detection"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
